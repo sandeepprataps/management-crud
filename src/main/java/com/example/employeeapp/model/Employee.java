@@ -1,40 +1,33 @@
-package com.example.teacherapp.model;
+package com.example.employeeapp.model;
 
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "teacher")
-public class Teacher {
+public class Employee {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
     private String name;
-    private String subject;
+    private String department;
 
-    // Getters & Setters
     public int getId() {
         return id;
     }
-
     public void setId(int id) {
         this.id = id;
     }
-
     public String getName() {
         return name;
     }
-
     public void setName(String name) {
         this.name = name;
     }
-
-    public String getSubject() {
-        return subject;
+    public String getDepartment() {
+        return department;
     }
-
-    public void setSubject(String subject) {
-        this.subject = subject;
+    public void setDepartment(String department) {
+        this.department = department;
     }
 }

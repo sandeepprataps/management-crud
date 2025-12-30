@@ -1,13 +1,13 @@
-package com.example.teacherapp;
+package com.example.employeeapp;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class TeacherappApplication {
+public class EmployeeApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(TeacherappApplication.class, args);
+		SpringApplication.run(EmployeeApplication.class, args);
 	}
 
 }
